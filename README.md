@@ -11,7 +11,8 @@ It should say **Official**. If it doesn't, don't install it.
 ## What's here
 
 - One folder per plugin: a README (what it does and what you need) and `plugin.zip`, the compiled plugin.
-- `plugins.json`: the list the tablet shows.
+- `plugins.json`: the list the tablet shows. A plugin appears there once its entry has a `version`, which is
+  added after that version's release is out.
 - Releases: one per plugin version, tagged like `weather-v1.0.0`, with `plugin.zip` and its signature.
   The tablet only runs a plugin when the signature matches GridWork's key.
 

@@ -24,6 +24,11 @@ def public_key():
     return "".join(line for line in text.splitlines() if line and not line.startswith("-----"))
 
 
+def as_numbers(version):
+    parts = [int(p) for p in str(version).split(".")]
+    return parts + [0] * (4 - len(parts))
+
+
 def text(entry, key, longest, where):
     value = entry.get(key)
     if not isinstance(value, str) or not value.strip() or len(value) > longest or not value.isprintable():
@@ -75,6 +80,15 @@ def main():
         if base64.b64decode(manifest.get("publicKey", "")) != key:
             stop(f"{folder}: plugin.zip doesn't carry GridWork's public key")
         versions[folder] = manifest["version"]
+        # "version" is the newest RELEASED one: it is added or raised only after its release is out,
+        # so a tablet never looks for a release that isn't there yet.
+        if "version" in entry:
+            if not VERSION.fullmatch(str(entry["version"])):
+                stop(f"{folder}: version in plugins.json isn't valid")
+            if as_numbers(entry["version"]) > as_numbers(manifest["version"]):
+                stop(f"{folder}: plugins.json is ahead of plugin.zip")
+        if "app" in entry and (type(entry["app"]) is not int or entry["app"] < 1):
+            stop(f"{folder}: app must be a whole number from 1")
     for entry in listed["plugins"]:
         for need in entry.get("needs", []):
             if need not in ids:
