@@ -56,6 +56,13 @@ def main():
     listed = json.loads((ROOT / "plugins.json").read_text(encoding="utf-8"))
     if listed.get("format") != 1 or not isinstance(listed.get("plugins"), list):
         stop("plugins.json needs format 1 and a list of plugins")
+    categories = [c.get("id") for c in listed.get("categories", [])]
+    for c in listed.get("categories", []):
+        if not FOLDER.fullmatch(str(c.get("id"))):
+            stop(f"category id {c.get('id')!r} isn't valid")
+        text(c, "name", 24, "categories")
+    if len(set(categories)) != len(categories) or len(categories) > 12:
+        stop("a category is listed twice, or there are more than 12")
     ids, folders, versions = set(), set(), {}
     key = base64.b64decode(public_key())
     for entry in listed["plugins"]:
@@ -68,8 +75,14 @@ def main():
         ids.add(plugin_id)
         text(entry, "name", 60, folder)
         text(entry, "description", 160, folder)
-        if "note" in entry:
-            text(entry, "note", 80, folder)
+        for key, longest in (("note", 80), ("adds", 80), ("needsGear", 120)):
+            if key in entry:
+                text(entry, key, longest, folder)
+        if entry.get("category") not in categories:
+            stop(f"{folder}: category {entry.get('category')!r} isn't in the list of categories")
+        words = entry.get("keywords", [])
+        if not isinstance(words, list) or len(words) > 20 or not all(isinstance(w, str) and 0 < len(w) <= 30 for w in words):
+            stop(f"{folder}: keywords must be up to 20 short words")
         if not (ROOT / folder / "README.md").is_file():
             stop(f"{folder}: README.md is missing")
         manifest = read_manifest(folder)

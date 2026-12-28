@@ -1,4 +1,26 @@
 {
   "format": 1,
+  "categories": [
+    {
+      "id": "smart-home",
+      "name": "Smart home"
+    },
+    {
+      "id": "music-tv",
+      "name": "Music & TV"
+    },
+    {
+      "id": "workshop",
+      "name": "Workshop"
+    },
+    {
+      "id": "daily-life",
+      "name": "Daily life"
+    },
+    {
+      "id": "computers",
+      "name": "Computers"
+    }
+  ],
   "plugins": []
 }
