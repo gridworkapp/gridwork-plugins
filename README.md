@@ -11,15 +11,19 @@ It should say **Official**. If it doesn't, don't install it.
 ## What's here
 
 - One folder per plugin: a README (what it does and what you need) and `plugin.zip`, the compiled plugin.
-- `plugins.json`: the list the tablet shows. A plugin appears there once its entry has a `version`, which is
-  added after that version's release is out.
+- `plugins.json`: the official plugins with their category and search words.
+- `index.json`, on [GitHub Pages](https://gridworkapp.github.io/gridwork-plugins/index.json): the one file tablets
+  read. An Action makes it every 6 hours and after each release, from the plugins here and every public
+  repository with the topic `gridwork-plugin`.
 - Releases: one per plugin version, tagged like `weather-v1.0.0`, with `plugin.zip` and its signature.
   The tablet only runs a plugin when the signature matches GridWork's key.
 
 ## Make your own
 
 Start from the [GridWork plugin template](https://github.com/gridworkapp/gridwork-plugin-template).
-Your plugin lives in your own repository and shows up on tablets under **Community**.
+Your plugin lives in your own repository. Give it the topic `gridwork-plugin` and it shows up on tablets,
+marked **Community**, within about 6 hours of its first release. To pick a category, also add one of these topics:
+`gridwork-smart-home`, `gridwork-music-tv`, `gridwork-workshop`, `gridwork-daily-life`, `gridwork-computers`.
 
 ## License
 
