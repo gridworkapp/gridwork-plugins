@@ -1,0 +1,7 @@
+# Keys never belong here (the public one in tools/ is fine)
+*.key
+*.pem
+!tools/official-public-key.pem
+__pycache__/
+out/
+.DS_Store
