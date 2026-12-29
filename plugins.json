@@ -120,6 +120,59 @@
         "moisture"
       ],
       "app": 2
+    },
+    {
+      "folder": "todo",
+      "id": "gridwork.todo",
+      "name": "To-do",
+      "description": "Lists with due dates, repeats and steps.",
+      "category": "daily-life",
+      "icon": "task_alt",
+      "adds": "1 widget and its own tab",
+      "keywords": [
+        "tasks",
+        "checklist",
+        "reminders",
+        "lists",
+        "chores",
+        "planner"
+      ],
+      "app": 3
+    },
+    {
+      "folder": "payday",
+      "id": "gridwork.payday",
+      "name": "Payday",
+      "description": "Your paydays in the calendar and the morning brief.",
+      "category": "daily-life",
+      "icon": "payments",
+      "adds": "Paydays in the calendar and the brief",
+      "keywords": [
+        "pay",
+        "salary",
+        "wages",
+        "money",
+        "schedule"
+      ],
+      "app": 3
+    },
+    {
+      "folder": "ai",
+      "id": "gridwork.ai",
+      "name": "AI connection",
+      "description": "Let an AI on your computer use what you switch on.",
+      "category": "computers",
+      "icon": "hub",
+      "adds": "A Settings page. Starts switched off.",
+      "needsGear": "An AI on your computer that supports MCP",
+      "keywords": [
+        "claude",
+        "mcp",
+        "assistant",
+        "chatgpt",
+        "automation"
+      ],
+      "app": 3
     }
   ]
 }
