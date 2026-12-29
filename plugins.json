@@ -110,7 +110,8 @@
       "adds": "Humidity next to your filament and a damp warning",
       "needsGear": "A sensor board in your filament box",
       "needs": [
-        "gridwork.sensors"
+        "gridwork.sensors",
+        "gridwork.filament"
       ],
       "keywords": [
         "dry box",
@@ -154,7 +155,10 @@
         "money",
         "schedule"
       ],
-      "app": 3
+      "app": 3,
+      "needs": [
+        "gridwork.calendar"
+      ]
     },
     {
       "folder": "ai",
@@ -228,7 +232,10 @@
         "voice monkey",
         "schedule"
       ],
-      "app": 5
+      "app": 5,
+      "needs": [
+        "gridwork.calendar"
+      ]
     },
     {
       "folder": "goodnight",
@@ -247,6 +254,80 @@
         "lights"
       ],
       "app": 5
+    },
+    {
+      "folder": "calendar",
+      "id": "gridwork.calendar",
+      "name": "Calendar",
+      "description": "What's next, your month at a glance, and all your calendars.",
+      "category": "daily-life",
+      "icon": "calendar",
+      "adds": "2 widgets, its own tab, and today's events in the morning brief",
+      "keywords": [
+        "events",
+        "month",
+        "week",
+        "appointments",
+        "google",
+        "schedule"
+      ],
+      "app": 6
+    },
+    {
+      "folder": "filament",
+      "id": "gridwork.filament",
+      "name": "Filament",
+      "description": "Your spools, where they are and how much is left.",
+      "category": "workshop",
+      "icon": "printer_3d",
+      "adds": "A spool library on the Printer tab",
+      "keywords": [
+        "spool",
+        "3d printing",
+        "pla",
+        "petg",
+        "material"
+      ],
+      "app": 6,
+      "needs": [
+        "gridwork.printer"
+      ]
+    },
+    {
+      "folder": "printer",
+      "id": "gridwork.printer",
+      "name": "Printer",
+      "description": "Watch your Bambu Lab printer: progress, live camera and controls.",
+      "category": "workshop",
+      "icon": "printer_3d",
+      "adds": "A widget, its own tab and a note when a print ends",
+      "needsGear": "A Bambu Lab printer in LAN-only mode with Developer Mode on",
+      "keywords": [
+        "bambu",
+        "3d printing",
+        "camera",
+        "a1",
+        "print"
+      ],
+      "app": 7
+    },
+    {
+      "folder": "spotify",
+      "id": "gridwork.spotify",
+      "name": "Spotify",
+      "description": "See what's playing, pick a song and choose the speaker.",
+      "category": "music-tv",
+      "icon": "music_note",
+      "adds": "A widget, and the song on the night screen",
+      "needsGear": "Spotify Premium and your own free Spotify developer app",
+      "keywords": [
+        "music",
+        "songs",
+        "playlist",
+        "speaker",
+        "player"
+      ],
+      "app": 7
     }
   ]
 }

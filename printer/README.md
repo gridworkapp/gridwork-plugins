@@ -1,0 +1,31 @@
+# Printer
+
+Your Bambu Lab printer on the wall: how far the print is, a live picture and the controls you need most.
+
+**Adds:** a widget, its own tab, and a note when a print ends or something needs you.
+
+## What you need
+
+- A Bambu Lab printer on the same network as the tablet. It's made and tested with an **A1 mini**; others may work.
+- For the controls: **LAN-only mode** and **Developer Mode** switched on, on the printer's own screen.
+  LAN-only mode takes the printer off Bambu's cloud, so the Bambu Handy app no longer reaches it.
+
+## Set it up
+
+1. On the printer's screen, look up its **IP address**, **access code** and **serial number**.
+2. Add the plugin in **Settings > Plugins**, open **Printer** and fill in those three.
+3. The Printer tab shows the printer within a few seconds.
+
+Tip: give the printer a fixed address in your router, so it doesn't change.
+
+## What it can do
+
+- Pause, resume and stop a print, change the speed, switch the light, home and move the head, load and unload filament.
+- It **can't start a print**. That stays with you and your slicer.
+- The **Filament** plugin adds a spool library to its tab.
+
+## Privacy
+
+The tablet talks straight to the printer on your own network. The access code stays on the tablet. Pictures you save go
+to the tablet's own photos. Deleting the plugin deletes the address, access code and serial number.
+The Kiln button opens the website kiln3d.com.
