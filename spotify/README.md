@@ -29,7 +29,8 @@ This part is optional. Playing on your phone, PC or speakers works without it.
 
 1. Install the Spotify app on the tablet and sign in to it.
 2. In your Spotify developer app, edit the app details and add an Android package: the name `com.deskdash` and the
-   SHA-1 fingerprint of the GridWork app you installed.
+   SHA-1 fingerprint of the GridWork app:
+   `27:65:28:C9:52:7E:9A:82:39:4B:73:34:C5:D4:97:5A:B5:9C:51:4B`
 
 ## If something doesn't work
 

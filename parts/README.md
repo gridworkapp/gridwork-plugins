@@ -15,7 +15,22 @@ shows as running low when the count gets under it.
 
 Photos come from the tablet's camera (it asks for permission the first time) or from your phone, by scanning a code.
 
+## IDs and labels
+
+- Every item can have its own ID in plain words, like `SCREW-M3-01`. The app suggests the next free one.
+- Put the ID on a label as a QR code. The code holds only the ID, so it means nothing outside your dashboard.
+- Tap **Scan** to find an item with the tablet's camera, or to move it to another place.
+
+## Use it from your phone
+
+Switch on the phone page in the plugin's settings to see and change your list from your phone, on your home network.
+It's off at first. You can scan labels there too, by taking a photo of them.
+
 ## Good to know
 
+- With the **Filament** plugin added, your spools show up in the list as well.
+
+- With the **AI connection** plugin, an AI you allow can suggest changes and pictures. Nothing changes, and no picture is
+  downloaded, until you say so on the tablet.
 - Everything is kept on the tablet. Backups include your list, but not the photos.
 - Deleting the plugin also deletes the list and the photos.

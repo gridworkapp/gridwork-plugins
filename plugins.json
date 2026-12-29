@@ -41,7 +41,7 @@
         "apps",
         "volume"
       ],
-      "app": 1
+      "app": 10
     },
     {
       "folder": "connections",
@@ -79,7 +79,7 @@
         "stock",
         "storage"
       ],
-      "app": 2
+      "app": 10
     },
     {
       "folder": "sensors",
@@ -176,7 +176,7 @@
         "chatgpt",
         "automation"
       ],
-      "app": 3
+      "app": 10
     },
     {
       "folder": "remote",
@@ -252,7 +252,7 @@
         "voice monkey",
         "schedule"
       ],
-      "app": 5,
+      "app": 10,
       "needs": [
         "gridwork.calendar"
       ]
@@ -273,7 +273,7 @@
         "alarm",
         "lights"
       ],
-      "app": 8
+      "app": 10
     },
     {
       "folder": "calendar",
@@ -291,7 +291,7 @@
         "google",
         "schedule"
       ],
-      "app": 6
+      "app": 10
     },
     {
       "folder": "filament",
@@ -299,7 +299,7 @@
       "name": "Filament",
       "description": "Your spools, where they are and how much is left.",
       "category": "workshop",
-      "icon": "printer_3d",
+      "icon": "album",
       "adds": "A spool library on the Printer tab",
       "keywords": [
         "spool",
@@ -308,9 +308,10 @@
         "petg",
         "material"
       ],
-      "app": 6,
+      "app": 9,
       "needs": [
-        "gridwork.printer"
+        "gridwork.printer",
+        "gridwork.parts"
       ]
     },
     {
@@ -329,7 +330,7 @@
         "a1",
         "print"
       ],
-      "app": 8
+      "app": 10
     },
     {
       "folder": "spotify",
@@ -347,7 +348,7 @@
         "speaker",
         "player"
       ],
-      "app": 7
+      "app": 10
     }
   ]
 }

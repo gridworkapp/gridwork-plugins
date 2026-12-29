@@ -6,7 +6,7 @@ Your filament spools: what you have, where it is, and how much is left.
 
 ## What you need
 
-- The **Printer** plugin.
+- The **Printer** and **Parts library** plugins. Your spools show up in the parts library too.
 - Optional: a kitchen scale, to weigh a spool.
 
 ## Set it up
@@ -18,6 +18,7 @@ Your filament spools: what you have, where it is, and how much is left.
 
 - When a print ends, its grams come off the spool. A print that stopped early takes off only its share.
 - If the grams of a print aren't known, it waits in a list until you fill them in.
+- Every spool can have its own ID in plain words, like `PLA-BLACK-01`, to write on it or put on a label.
 - Enter the weight of the empty spool once, and you can weigh a spool to correct what's left.
 
 ## Privacy
