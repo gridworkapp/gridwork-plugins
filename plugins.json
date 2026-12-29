@@ -173,6 +173,43 @@
         "automation"
       ],
       "app": 3
+    },
+    {
+      "folder": "weather",
+      "id": "gridwork.weather",
+      "name": "Weather",
+      "description": "The weather now and the next days.",
+      "category": "daily-life",
+      "icon": "brief",
+      "adds": "1 widget and the weather in the morning brief",
+      "keywords": [
+        "forecast",
+        "rain",
+        "temperature",
+        "snow",
+        "sun"
+      ],
+      "app": 4
+    },
+    {
+      "folder": "lights",
+      "id": "gridwork.lights",
+      "name": "Lights",
+      "description": "Switch, dim and color your Tuya or Smart Life lights.",
+      "category": "smart-home",
+      "icon": "light_on",
+      "adds": "Widgets for lights and rooms, and quick buttons",
+      "needsGear": "Tuya or Smart Life lights, with each device ID and local key",
+      "keywords": [
+        "lamp",
+        "bulb",
+        "led",
+        "tuya",
+        "smart life",
+        "rooms",
+        "dimmer"
+      ],
+      "app": 4
     }
   ]
 }
