@@ -22,5 +22,45 @@
       "name": "Computers"
     }
   ],
-  "plugins": []
+  "plugins": [
+    {
+      "folder": "fire-tv",
+      "id": "gridwork.firetv",
+      "name": "Fire TV",
+      "description": "Open TV apps, use a remote and turn the TV on or off.",
+      "category": "music-tv",
+      "icon": "tv",
+      "adds": "1 widget, a remote and 3 quick buttons",
+      "needsGear": "A Fire TV with ADB debugging switched on",
+      "keywords": [
+        "television",
+        "remote",
+        "netflix",
+        "stick",
+        "amazon",
+        "apps",
+        "volume"
+      ],
+      "app": 1
+    },
+    {
+      "folder": "connections",
+      "id": "gridwork.pcpi",
+      "name": "Connections",
+      "description": "See if your PC is awake and wake it with one tap.",
+      "category": "computers",
+      "icon": "computer",
+      "adds": "1 widget and a Wake PC button",
+      "needsGear": "A PC with Wake-on-LAN, connected by cable",
+      "keywords": [
+        "pc",
+        "wake on lan",
+        "raspberry pi",
+        "server",
+        "network",
+        "desktop"
+      ],
+      "app": 1
+    }
+  ]
 }

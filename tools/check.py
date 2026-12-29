@@ -59,7 +59,7 @@ def main():
     if len(set(categories)) != len(categories) or len(categories) > 12:
         stop("a category is listed twice, or there are more than 12")
     ids, folders, versions = set(), set(), {}
-    key = base64.b64decode(public_key())
+    official_key = base64.b64decode(public_key())
     for entry in listed["plugins"]:
         folder, plugin_id = entry.get("folder", ""), entry.get("id", "")
         if not FOLDER.fullmatch(folder) or folder == "tools" or folder in folders:
@@ -70,11 +70,13 @@ def main():
         ids.add(plugin_id)
         text(entry, "name", 60, folder)
         text(entry, "description", 160, folder)
-        for key, longest in (("note", 80), ("adds", 80), ("needsGear", 120)):
-            if key in entry:
-                text(entry, key, longest, folder)
+        for field, longest in (("note", 80), ("adds", 80), ("needsGear", 120)):
+            if field in entry:
+                text(entry, field, longest, folder)
         if entry.get("category") not in categories:
             stop(f"{folder}: category {entry.get('category')!r} isn't in the list of categories")
+        if "icon" in entry and not re.fullmatch(r"[a-z0-9_]{1,30}", str(entry["icon"])):
+            stop(f"{folder}: icon must be one of the app's icon names, like \"tv\"")
         words = entry.get("keywords", [])
         if not isinstance(words, list) or len(words) > 20 or not all(isinstance(w, str) and 0 < len(w) <= 30 for w in words):
             stop(f"{folder}: keywords must be up to 20 short words")
@@ -85,11 +87,13 @@ def main():
             stop(f"{folder}: plugin.zip has another id")
         if not VERSION.fullmatch(str(manifest.get("version", ""))):
             stop(f"{folder}: plugin.zip has no valid version")
-        if base64.b64decode(manifest.get("publicKey", "")) != key:
+        if base64.b64decode(manifest.get("publicKey", "")) != official_key:
             stop(f"{folder}: plugin.zip doesn't carry GridWork's public key")
         versions[folder] = manifest["version"]
         if "app" in entry and (type(entry["app"]) is not int or entry["app"] < 1):
             stop(f"{folder}: app must be a whole number from 1")
+        if manifest.get("internal") is True and manifest.get("appLevel") != entry.get("app"):
+            stop(f"{folder}: app in plugins.json must be {manifest.get('appLevel')}, like in plugin.zip")
     for entry in listed["plugins"]:
         for need in entry.get("needs", []):
             if need not in ids:
