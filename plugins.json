@@ -138,7 +138,7 @@
         "chores",
         "planner"
       ],
-      "app": 3
+      "app": 8
     },
     {
       "folder": "payday",
@@ -179,6 +179,26 @@
       "app": 3
     },
     {
+      "folder": "remote",
+      "id": "gridwork.remote",
+      "name": "Remote Access",
+      "description": "See and use what you allow from a phone widget, through your own Raspberry Pi.",
+      "category": "computers",
+      "icon": "phone",
+      "adds": "A Settings page. Starts switched off.",
+      "needsGear": "An always-on Raspberry Pi or computer running your own relay",
+      "keywords": [
+        "phone",
+        "iphone",
+        "widget",
+        "away",
+        "raspberry pi",
+        "tailscale",
+        "relay"
+      ],
+      "app": 8
+    },
+    {
       "folder": "weather",
       "id": "gridwork.weather",
       "name": "Weather",
@@ -213,7 +233,7 @@
         "rooms",
         "dimmer"
       ],
-      "app": 4
+      "app": 8
     },
     {
       "folder": "shifts",
@@ -253,7 +273,7 @@
         "alarm",
         "lights"
       ],
-      "app": 5
+      "app": 8
     },
     {
       "folder": "calendar",
@@ -309,7 +329,7 @@
         "a1",
         "print"
       ],
-      "app": 7
+      "app": 8
     },
     {
       "folder": "spotify",
