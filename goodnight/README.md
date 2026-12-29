@@ -1,0 +1,23 @@
+# Goodnight
+
+One tap before bed: lights off, tomorrow's alarms set, night mode on.
+
+**Adds:** 1 widget.
+
+## What you need
+
+Nothing. It does more with other plugins:
+
+- **Lights:** turns your lights off.
+- **Shifts & Alexa:** sets the alarms for tomorrow's shift.
+- **Night mode** (part of the app, in **Settings > Your day**): dims the screen.
+
+If one of them isn't installed or is switched off, Goodnight says so and does the rest.
+
+## Set it up
+
+Add the plugin in **Settings > Plugins**, then put the **Goodnight** widget on Home.
+
+## Privacy
+
+It connects to nothing itself. It only asks the plugins above to do their part.

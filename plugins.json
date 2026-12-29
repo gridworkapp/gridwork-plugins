@@ -189,7 +189,7 @@
         "snow",
         "sun"
       ],
-      "app": 4
+      "app": 5
     },
     {
       "folder": "lights",
@@ -210,6 +210,43 @@
         "dimmer"
       ],
       "app": 4
+    },
+    {
+      "folder": "shifts",
+      "id": "gridwork.shifts",
+      "name": "Shifts & Alexa",
+      "description": "Pick tomorrow's shift and let Alexa set the alarms.",
+      "category": "daily-life",
+      "icon": "alarm",
+      "adds": "Your shifts in the calendar, and alarms for each shift",
+      "needsGear": "An Alexa speaker and a Voice Monkey account",
+      "keywords": [
+        "work",
+        "shift",
+        "alarm",
+        "alexa",
+        "voice monkey",
+        "schedule"
+      ],
+      "app": 5
+    },
+    {
+      "folder": "goodnight",
+      "id": "gridwork.goodnight",
+      "name": "Goodnight",
+      "description": "One tap for bed: lights off, alarms set, night mode on.",
+      "category": "daily-life",
+      "icon": "bedtime",
+      "adds": "1 widget",
+      "keywords": [
+        "night",
+        "sleep",
+        "bed",
+        "routine",
+        "alarm",
+        "lights"
+      ],
+      "app": 5
     }
   ]
 }
