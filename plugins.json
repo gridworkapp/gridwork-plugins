@@ -61,6 +61,65 @@
         "desktop"
       ],
       "app": 1
+    },
+    {
+      "folder": "parts",
+      "id": "gridwork.parts",
+      "name": "Parts library",
+      "description": "What parts you have, where, and what's low.",
+      "category": "workshop",
+      "icon": "parts",
+      "adds": "1 widget and its own tab",
+      "keywords": [
+        "screws",
+        "magnets",
+        "electronics",
+        "drawers",
+        "inventory",
+        "stock",
+        "storage"
+      ],
+      "app": 2
+    },
+    {
+      "folder": "sensors",
+      "id": "gridwork.sensors",
+      "name": "Sensors",
+      "description": "Temperature and humidity from Wi-Fi boards you build.",
+      "category": "smart-home",
+      "icon": "thermometer",
+      "adds": "1 widget and a building guide",
+      "needsGear": "A sensor board you build (its program isn't published yet)",
+      "keywords": [
+        "temperature",
+        "humidity",
+        "pressure",
+        "esp32",
+        "room",
+        "climate"
+      ],
+      "app": 2
+    },
+    {
+      "folder": "filament-humidity",
+      "id": "gridwork.filamenthumidity",
+      "name": "Filament humidity",
+      "description": "See how dry your filament box is, with a warning when it gets damp.",
+      "category": "workshop",
+      "icon": "humidity",
+      "adds": "Humidity next to your filament and a damp warning",
+      "needsGear": "A sensor board in your filament box",
+      "needs": [
+        "gridwork.sensors"
+      ],
+      "keywords": [
+        "dry box",
+        "damp",
+        "spool",
+        "3d printing",
+        "moisture"
+      ],
+      "app": 2
     }
   ]
 }
