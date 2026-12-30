@@ -15,6 +15,11 @@ shows as running low when the count gets under it.
 
 Photos come from the tablet's camera (it asks for permission the first time) or from your phone, by scanning a code.
 
+## Places and bins
+
+A place can be a shelf, a drawer or a bin, and a bin can sit in a shelf or drawer. Set **Sits in** when you add or
+edit a place. Move the bin and everything in it moves along.
+
 ## IDs and labels
 
 - Every item can have its own ID in plain words, like `SCREW-M3-01`. The app suggests the next free one.
@@ -36,6 +41,12 @@ It's off at first. You can scan labels there too, by taking a photo of them.
 - Deleting the plugin also deletes the list and the photos.
 
 ## What's new
+
+### 1.2.0
+
+- Put a bin in a spot, like "Bin 3 · Shelf A".
+- Looking at a shelf also shows what's in its bins.
+- Scan a bin, then a shelf, to move the whole bin.
 
 ### 1.1.0
 
