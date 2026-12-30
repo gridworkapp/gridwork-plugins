@@ -366,6 +366,23 @@
         "date",
         "event"
       ]
+    },
+    {
+      "folder": "labels",
+      "id": "gridwork.labels",
+      "name": "Labels",
+      "description": "Prints labels with a QR code for filament rolls, parts, places and anything you type.",
+      "category": "workshop",
+      "icon": "label",
+      "adds": "1 tab and a Settings page",
+      "keywords": [
+        "label",
+        "printer",
+        "qr",
+        "filament",
+        "zpl",
+        "sticker"
+      ]
     }
   ]
 }
