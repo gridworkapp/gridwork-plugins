@@ -47,6 +47,10 @@ POST. Add a new `X-Gridwork-Tap` id for each tap, so a request sent twice acts o
 
 ## What's new
 
+### 1.0.1
+
+- A tap that failed can be tried again instead of looking like it worked.
+
 ### 1.0.0
 
 - First version.

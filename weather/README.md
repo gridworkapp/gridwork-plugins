@@ -23,6 +23,10 @@ looked up by the tablet's own Android service. Deleting the plugin also deletes 
 
 ## What's new
 
+### 1.0.1
+
+- Safer handling of answers from the weather service.
+
 ### 1.0.0
 
 - First version.

@@ -19,6 +19,12 @@ Add the plugin in **Settings > Plugins**. If its tab isn't in the tab bar, add i
 
 ## What's new
 
+### 1.1.1
+
+- A list that can't be read is no longer replaced with an empty one, and you're told when saving fails.
+- A deleted list no longer comes back.
+- Impossible dates can't freeze the app.
+
 ### 1.1.0
 
 - Works with the Remote Access plugin.

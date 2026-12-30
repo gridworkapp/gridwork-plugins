@@ -48,6 +48,12 @@ Not made by or connected to Spotify. Spotify can change its rules for personal a
 
 ## What's new
 
+### 1.1.1
+
+- Connecting your account now asks for the Settings unlock.
+- Signing out also clears your searches and last song.
+- An odd answer from Spotify can no longer close the dashboard.
+
 ### 1.1.0
 
 - Plugins you allow can control your music. Each one has its own switch, off at first.

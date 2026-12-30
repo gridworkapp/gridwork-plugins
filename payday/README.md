@@ -19,6 +19,10 @@ It only knows dates. It never asks for amounts or bank details, and the dates st
 
 ## What's new
 
+### 1.0.1
+
+- An impossible pay day can no longer cause problems.
+
 ### 1.0.0
 
 - First version.

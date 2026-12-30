@@ -28,6 +28,11 @@ Adding a light to Smart Life again gives it a new local key. Enter the new one o
 
 ## What's new
 
+### 1.1.1
+
+- One bad saved key no longer stops all the lights.
+- If only some lights changed, you're told.
+
 ### 1.1.0
 
 - Works with the Remote Access plugin.

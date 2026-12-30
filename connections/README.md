@@ -36,6 +36,10 @@ It only talks to the addresses you enter, inside your home network.
 
 ## What's new
 
+### 1.0.1
+
+- Safer handling of answers from your Pi.
+
 ### 1.0.0
 
 - First version.

@@ -28,6 +28,12 @@ Deleting the plugin deletes its settings, never your events.
 
 ## What's new
 
+### 1.1.1
+
+- Saving shifts leaves your other calendars alone, and tells you about shifts it can't change.
+- At least one calendar always stays shown.
+- The phone form ignores impossible dates.
+
 ### 1.1.0
 
 - Plugins you allow can see your calendar. Each one has its own switch, off at first.

@@ -32,6 +32,11 @@ The Kiln button opens the website kiln3d.com.
 
 ## What's new
 
+### 1.2.1
+
+- Your access code now only goes to your own printer. If its identity changes, you can trust it again in Settings.
+- Odd camera pictures and messages are ignored.
+
 ### 1.2.0
 
 - Plugins you allow can see and pause a print. Each one has its own switch, off at first. None can start one.

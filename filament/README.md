@@ -27,6 +27,10 @@ Everything is kept on the tablet. Deleting the plugin also deletes your spools.
 
 ## What's new
 
+### 1.1.1
+
+- Your spools are never replaced after a read error, and you're told when saving fails.
+
 ### 1.1.0
 
 - Your spools show up in the Parts library, so that plugin is now needed.

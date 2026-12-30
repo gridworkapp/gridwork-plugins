@@ -42,6 +42,10 @@ It's off at first. You can scan labels there too, by taking a photo of them.
 
 ## What's new
 
+### 1.2.1
+
+- An AI you connect can't search your notes anymore.
+
 ### 1.2.0
 
 - Put a bin in a spot, like "Bin 3 · Shelf A".

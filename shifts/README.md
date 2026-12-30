@@ -27,6 +27,10 @@ Alexa sets the real alarms from its own routine. If you change an alarm on the t
 
 ## What's new
 
+### 1.1.1
+
+- Safer handling of answers from Voice Monkey.
+
 ### 1.1.0
 
 - Plugins you allow can see your shifts. Each one has its own switch, off at first.

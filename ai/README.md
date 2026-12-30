@@ -27,6 +27,12 @@ Lets an AI on your computer, such as Claude Code, see and use the parts of your 
 
 ## What's new
 
+### 1.1.1
+
+- A computer you didn't allow can't ask again until you open Connect an AI.
+- Notes on your parts stay private.
+- Stricter checks on incoming messages.
+
 ### 1.1.0
 
 - An AI you allow can suggest a picture for a part. Nothing is downloaded until you tap Show picture.
