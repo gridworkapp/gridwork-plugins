@@ -24,3 +24,13 @@ Alexa sets the real alarms from its own routine. If you change an alarm on the t
 - The token is saved on the tablet. When alarms are set, only the token and the device's name are sent, to Voice Monkey.
 - Your shift times go into the calendar you use on the tablet.
 - Deleting the plugin also deletes the token and your shifts from the tablet. Events already in your calendar stay.
+
+## What's new
+
+### 1.1.0
+
+- Plugins you allow can see your shifts. Each one has its own switch, off at first.
+
+### 1.0.0
+
+- First version.

@@ -24,3 +24,16 @@ Your filament spools: what you have, where it is, and how much is left.
 ## Privacy
 
 Everything is kept on the tablet. Deleting the plugin also deletes your spools.
+
+## What's new
+
+### 1.1.0
+
+- Your spools show up in the Parts library, so that plugin is now needed.
+- Every spool can have its own ID in plain words, like PLA-BLACK-01.
+- Scan a label to open a spool or move it.
+- Spools have a place.
+
+### 1.0.0
+
+- First version.

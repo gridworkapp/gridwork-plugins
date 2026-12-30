@@ -33,3 +33,9 @@ Pi. That page isn't published yet, so for now leave the Pi address empty. The PC
 ## Privacy
 
 It only talks to the addresses you enter, inside your home network.
+
+## What's new
+
+### 1.0.0
+
+- First version.

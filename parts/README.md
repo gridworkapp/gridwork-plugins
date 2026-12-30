@@ -34,3 +34,17 @@ It's off at first. You can scan labels there too, by taking a photo of them.
   downloaded, until you say so on the tablet.
 - Everything is kept on the tablet. Backups include your list, but not the photos.
 - Deleting the plugin also deletes the list and the photos.
+
+## What's new
+
+### 1.1.0
+
+- See and change your list from your phone, on your home network. Off until you switch it on.
+- Every part, place and spool can have its own ID in plain words.
+- Scan a label to find an item or move it to another place.
+- Your filament spools show up in the list too.
+- An AI you allow can suggest a picture for a part.
+
+### 1.0.0
+
+- First version.

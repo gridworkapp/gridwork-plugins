@@ -45,3 +45,13 @@ The tablet talks straight to Spotify. Your login stays on the tablet, and deleti
 connection on Spotify's side too, remove the app under **Apps** in your Spotify account settings.
 
 Not made by or connected to Spotify. Spotify can change its rules for personal apps at any time.
+
+## What's new
+
+### 1.1.0
+
+- Plugins you allow can control your music. Each one has its own switch, off at first.
+
+### 1.0.0
+
+- First version.

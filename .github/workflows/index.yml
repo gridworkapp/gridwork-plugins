@@ -9,7 +9,7 @@ on:
     - cron: "23 */6 * * *"
   push:
     branches: [main]
-    paths: [plugins.json, tools/make_index.py, .github/workflows/index.yml]
+    paths: [plugins.json, "*/README.md", tools/make_index.py, tools/notes.py, .github/workflows/index.yml]
   workflow_dispatch:
 
 permissions:

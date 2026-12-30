@@ -44,3 +44,9 @@ POST. Add a new `X-Gridwork-Tap` id for each tap, so a request sent twice acts o
 | `POST /routines/goodnight/run` | |
 | `POST /printer/pause`, `POST /printer/resume` | |
 | `POST /printer/speed` | `{"mode": "silent"}`, `standard`, `sport` or `ludicrous` |
+
+## What's new
+
+### 1.0.0
+
+- First version.

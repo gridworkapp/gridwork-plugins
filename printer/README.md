@@ -29,3 +29,17 @@ Tip: give the printer a fixed address in your router, so it doesn't change.
 The tablet talks straight to the printer on your own network. The access code stays on the tablet. Pictures you save go
 to the tablet's own photos. Deleting the plugin deletes the address, access code and serial number.
 The Kiln button opens the website kiln3d.com.
+
+## What's new
+
+### 1.2.0
+
+- Plugins you allow can see and pause a print. Each one has its own switch, off at first. None can start one.
+
+### 1.1.0
+
+- Works with the Remote Access plugin.
+
+### 1.0.0
+
+- First version.

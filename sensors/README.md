@@ -22,3 +22,9 @@ that runs it.
 ## Privacy
 
 Readings go straight from the board to the tablet, inside your home network.
+
+## What's new
+
+### 1.0.0
+
+- First version.

@@ -25,6 +25,9 @@ Your plugin lives in your own repository. Give it the topic `gridwork-plugin` an
 marked **Community**, within about 6 hours of its first release. To pick a category, also add one of these topics:
 `gridwork-smart-home`, `gridwork-music-tv`, `gridwork-workshop`, `gridwork-daily-life`, `gridwork-computers`.
 
+**What's new.** List what changed in the text of your GitHub release, one `- ` line each (6 at most).
+Tablets show it next to your update.
+
 ## License
 
 MIT, see `LICENSE`.

@@ -32,3 +32,13 @@ Menu names differ a little between Fire TV models.
 ## Privacy
 
 It only talks to the address you enter, inside your home network.
+
+## What's new
+
+### 1.1.0
+
+- Plugins you allow can control your TV. Each one has its own switch, off at first.
+
+### 1.0.0
+
+- First version.

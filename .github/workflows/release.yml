@@ -58,6 +58,11 @@ jobs:
           printf '%s\n' "$PLUGIN_SIGNING_KEY" > "$key"
           openssl dgst -sha256 -sign "$key" -out out/plugin.zip.sig out/plugin.zip
           openssl dgst -sha256 -verify tools/official-public-key.pem -signature out/plugin.zip.sig out/plugin.zip
+      # What's new in this version, from the plugin's README. This step never sees the key.
+      - name: Notes
+        env:
+          FOLDER: ${{ needs.check.outputs.folder }}
+        run: python3 tools/notes.py "$FOLDER" > out/notes.md
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: plugin
@@ -81,7 +86,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           RELEASE_TAG: ${{ github.ref_name }}
-        run: gh release create "$RELEASE_TAG" plugin.zip plugin.zip.sig --verify-tag --title "$RELEASE_TAG" --latest=false --notes "Install it on the tablet in Settings > Plugins."
+        run: gh release create "$RELEASE_TAG" plugin.zip plugin.zip.sig --verify-tag --title "$RELEASE_TAG" --latest=false --notes-file notes.md
 
   index:
     needs: publish

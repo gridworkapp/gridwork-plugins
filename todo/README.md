@@ -16,3 +16,13 @@ Add the plugin in **Settings > Plugins**. If its tab isn't in the tab bar, add i
 
 - Everything is kept on the tablet. There is no account and nothing is sent to the internet.
 - Deleting the plugin also deletes your lists.
+
+## What's new
+
+### 1.1.0
+
+- Works with the Remote Access plugin.
+
+### 1.0.0
+
+- First version.

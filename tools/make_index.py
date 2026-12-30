@@ -14,6 +14,8 @@ import base64, datetime, hashlib, io, json, os, re, subprocess, sys, tempfile, u
 import urllib.error, urllib.parse, urllib.request, zipfile
 from pathlib import Path
 
+from notes import bullets, readme_notes
+
 ROOT = Path(__file__).resolve().parent.parent
 OWNER, LIBRARY, TOPIC = "gridworkapp", "gridworkapp/gridwork-plugins", "gridwork-plugin"
 MAX_ZIP, MAX_SIG, MAX_UNPACKED, MAX_MANIFEST = 5 << 20, 256, 10 << 20, 64 << 10
@@ -114,6 +116,11 @@ def read_release(repo, tag):
             "sha256": hashlib.sha256(data).hexdigest(), "signer": fingerprint(key)}
 
 
+def noted(lines):
+    """What's new in this version, left out when nobody wrote it down."""
+    return {"notes": lines} if lines else {}
+
+
 def library(listed):
     """GridWork's own plugins: the newest release of each folder in plugins.json."""
     tags = []
@@ -133,7 +140,7 @@ def library(listed):
         if facts["id"] != entry["id"] or facts["version"] != version:
             raise SystemExit(f"{entry['folder']}: the release doesn't match plugins.json")
         extra = {k: v for k, v in entry.items() if k != "id"}
-        yield {**facts, **extra}
+        yield {**facts, **extra, **noted(readme_notes(entry["folder"], version))}
 
 
 def others(categories):
@@ -150,7 +157,8 @@ def others(categories):
         if name.lower() == LIBRARY or repo.get("disabled") or repo.get("private"):
             continue
         try:
-            facts = read_release(name, api(f"repos/{name}/releases/latest")["tag_name"])
+            release = api(f"repos/{name}/releases/latest")
+            facts = {**read_release(name, release["tag_name"]), **noted(bullets(release.get("body") or ""))}
         except Skip as why:
             print(f"- {name}: left out, {why}")
             continue

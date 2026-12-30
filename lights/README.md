@@ -25,3 +25,13 @@ Adding a light to Smart Life again gives it a new local key. Enter the new one o
 - The tablet talks straight to your lights, inside your home network. Nothing goes to the Tuya cloud.
 - The local keys are saved on the tablet. A saved key is never shown again.
 - Deleting the plugin also deletes your lights, their keys, names and rooms.
+
+## What's new
+
+### 1.1.0
+
+- Works with the Remote Access plugin.
+
+### 1.0.0
+
+- First version.

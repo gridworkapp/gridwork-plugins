@@ -16,3 +16,9 @@ Shows your paydays in the calendar and tells you in the morning brief when payda
 ## Good to know
 
 It only knows dates. It never asks for amounts or bank details, and the dates stay on the tablet.
+
+## What's new
+
+### 1.0.0
+
+- First version.

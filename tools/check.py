@@ -8,6 +8,8 @@ Uses only Python's own library. Never needs or sees the signing key.
 import base64, hashlib, json, re, sys, zipfile
 from pathlib import Path
 
+from notes import readme_notes
+
 ROOT = Path(__file__).resolve().parent.parent
 FOLDER = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 ID = re.compile(r"gridwork(\.[a-z0-9-]+)+")
@@ -90,6 +92,8 @@ def main():
         if base64.b64decode(manifest.get("publicKey", "")) != official_key:
             stop(f"{folder}: plugin.zip doesn't carry GridWork's public key")
         versions[folder] = manifest["version"]
+        if not readme_notes(folder, manifest["version"]):
+            stop(f"{folder}: README.md needs a list under \"### {manifest['version']}\" in its What's new part")
         if "app" in entry and (type(entry["app"]) is not int or entry["app"] < 1):
             stop(f"{folder}: app must be a whole number from 1")
         if manifest.get("internal") is True and manifest.get("appLevel") != entry.get("app"):

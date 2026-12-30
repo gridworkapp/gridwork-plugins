@@ -24,3 +24,13 @@ Lets an AI on your computer, such as Claude Code, see and use the parts of your 
 - It can never start a 3D print.
 - The connection isn't encrypted, so only use it on a network you trust.
 - Hold an AI's name to remove it. Its key stops working at once.
+
+## What's new
+
+### 1.1.0
+
+- An AI you allow can suggest a picture for a part. Nothing is downloaded until you tap Show picture.
+
+### 1.0.0
+
+- First version.

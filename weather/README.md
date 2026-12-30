@@ -20,3 +20,9 @@ No widget? You can allow the location in **Settings > Tablet & Security > Permis
 
 The plugin sends your approximate location (rounded to about 1 km) to Open-Meteo to get the forecast. Your town's name is
 looked up by the tablet's own Android service. Deleting the plugin also deletes the remembered location.
+
+## What's new
+
+### 1.0.0
+
+- First version.

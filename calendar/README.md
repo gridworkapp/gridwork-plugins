@@ -25,3 +25,13 @@ settings and switch calendar sync on.
 
 The plugin reads and writes the calendars on your tablet. It sends nothing anywhere itself; syncing is done by Android.
 Deleting the plugin deletes its settings, never your events.
+
+## What's new
+
+### 1.1.0
+
+- Plugins you allow can see your calendar. Each one has its own switch, off at first.
+
+### 1.0.0
+
+- First version.
