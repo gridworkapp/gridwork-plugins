@@ -6,6 +6,11 @@ It looks at this repository's releases and at every public repository with the t
 gridwork-plugin, takes the newest release of each, and lists the ones whose plugin.zip is well
 formed and whose signature matches the key inside it.
 
+A stranger's repository can never stop the run: whatever goes wrong with it, it is left out with a
+line in the log. GridWork's own plugins go in first and are the opposite: if one can't be read, the
+run fails loudly and the last good list stays online. Community entries stop early enough that the
+tablet (which refuses a list over 1 MB as a whole) can always read it.
+
 The list is a convenience, never a promise: a tablet checks the signature again itself. Plugin code
 is never run here, only the manifest is read. Uses only Python's own library and openssl.
 GITHUB_TOKEN (optional) only raises GitHub's request limit and goes to api.github.com alone.
@@ -20,6 +25,9 @@ ROOT = Path(__file__).resolve().parent.parent
 OWNER, LIBRARY, TOPIC = "gridworkapp", "gridworkapp/gridwork-plugins", "gridwork-plugin"
 MAX_ZIP, MAX_SIG, MAX_UNPACKED, MAX_MANIFEST = 5 << 20, 256, 10 << 20, 64 << 10
 MAX_REPOS = 300
+# The tablet's own limits for index.json (PluginLibrary.kt), and where community entries stop.
+MAX_INDEX, MAX_ENTRIES, COMMUNITY_ROOM = 1 << 20, 500, 700 << 10
+MAX_LEVEL = 1_000_000  # minAppApi is a small whole number
 REPO = re.compile(r"[A-Za-z0-9-]{1,39}/[A-Za-z0-9._-]{1,100}")
 TAG = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,79}")
 ID = re.compile(r"[a-z0-9]+(\.[a-z0-9-]+)+")
@@ -90,17 +98,25 @@ def read_release(repo, tag):
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         if sorted(z.namelist()) != ["classes.dex", "deskdash-plugin.json"]:
             raise Skip("unexpected files in plugin.zip")
+        # The tablet reads stored and deflated only; other kinds can unpack without any limit.
+        if any(i.compress_type not in (zipfile.ZIP_STORED, zipfile.ZIP_DEFLATED) for i in z.infolist()):
+            raise Skip("unknown kind of compression")
         if sum(i.file_size for i in z.infolist()) > MAX_UNPACKED or z.getinfo("deskdash-plugin.json").file_size > MAX_MANIFEST:
             raise Skip("unpacks too big")
         manifest = json.loads(z.read("deskdash-plugin.json").decode("utf-8"))
+    if not isinstance(manifest, dict):
+        raise Skip("the manifest isn't a set of named values")
     plugin_id, version, level = manifest.get("id"), manifest.get("version"), manifest.get("minAppApi")
     if not isinstance(plugin_id, str) or len(plugin_id) > 64 or not ID.fullmatch(plugin_id):
         raise Skip("no valid id")
     if not isinstance(version, str) or not VERSION.fullmatch(version):
         raise Skip("no valid version")
-    if type(level) is not int:
+    if type(level) is not int or not 0 < level <= MAX_LEVEL:
         raise Skip("no minAppApi")
-    key = base64.b64decode(manifest.get("publicKey", ""), validate=True)
+    public_key = manifest.get("publicKey")
+    if not isinstance(public_key, str):
+        raise Skip("no publicKey")
+    key = base64.b64decode(public_key, validate=True)
     if not signed_by(key, data, signature):
         raise Skip("the signature doesn't match")
     ours = key == pem_key(ROOT / "tools/official-public-key.pem")
@@ -153,46 +169,81 @@ def others(categories):
         if len(found) < 100:
             break
     for repo in repos:
-        name = repo["full_name"]
-        if name.lower() == LIBRARY or repo.get("disabled") or repo.get("private"):
-            continue
+        name = "a repository"
         try:
+            name = repo["full_name"]
+            if name.lower() == LIBRARY or repo.get("disabled") or repo.get("private"):
+                continue
             release = api(f"repos/{name}/releases/latest")
             facts = {**read_release(name, release["tag_name"]), **noted(bullets(release.get("body") or ""))}
+            picked = [t[len("gridwork-"):] for t in repo.get("topics", []) if t.startswith("gridwork-")]
+            category = next((c for c in picked if c in categories), None)
         except Skip as why:
             print(f"- {name}: left out, {why}")
             continue
         except urllib.error.HTTPError as e:
-            if e.code != 404:
-                raise  # GitHub is having a moment: keep the last good list instead of a short one
-            print(f"- {name}: left out, no plugin release")
+            if rate_limited(e):
+                raise  # GitHub's limit, nobody's repository: keep the last good list instead of a short one
+            print(f"- {name}: left out, {'no plugin release' if e.code == 404 else f'error {e.code}'}")
             continue
-        except (ValueError, KeyError, RuntimeError, NotImplementedError, zipfile.BadZipFile, subprocess.TimeoutExpired) as e:
+        except Exception as e:  # a stranger's repository may never stop the list
             print(f"- {name}: left out, unreadable ({type(e).__name__})")
             continue
-        picked = [t[len("gridwork-"):] for t in repo.get("topics", []) if t.startswith("gridwork-")]
-        category = next((c for c in picked if c in categories), None)
         yield {**facts, **({"category": category} if category else {})}
+
+
+def rate_limited(error):
+    headers = error.headers or {}
+    return error.code == 429 or (error.code == 403 and (
+        headers.get("x-ratelimit-remaining") == "0" or headers.get("retry-after") is not None))
+
+
+def size(value):
+    return len(json.dumps(value, ensure_ascii=False).encode("utf-8"))
+
+
+def build(listed, made):
+    """The whole list: GridWork's own first, then community entries while there is room."""
+    categories = listed.get("categories", [])
+    plugins, seen = [], set()
+
+    def add(p):
+        # The first one listed keeps an id: GridWork's own, then the most starred.
+        if p["id"] in seen:
+            print(f"- {p['repo']}: left out, {p['id']} is already listed")
+            return
+        seen.add(p["id"])
+        plugins.append(p)
+        print(f"+ {p['id']} {p['version']}")
+
+    for p in library(listed):  # any failure here stops the run
+        add(p)
+    index = {"format": 1, "made": made, "categories": categories, "plugins": plugins}
+    used = size(index)
+    if not plugins:
+        raise SystemExit("None of GridWork's own plugins were found")
+    if used > MAX_INDEX or len(plugins) > MAX_ENTRIES:
+        raise SystemExit("GridWork's own plugins are already more than a tablet reads")
+    for p in others({c["id"] for c in categories}):
+        more = size(p) + 2  # and the ", " before it
+        if len(plugins) >= MAX_ENTRIES or used + more > COMMUNITY_ROOM:
+            print("- the list is full: the remaining community plugins are left out")
+            break
+        before = len(plugins)
+        add(p)
+        if len(plugins) > before:
+            used += more
+    return index
 
 
 def main():
     listed = json.loads((ROOT / "plugins.json").read_text(encoding="utf-8"))
-    categories = listed.get("categories", [])
-    plugins, seen = [], set()
-    for p in [*library(listed), *others({c["id"] for c in categories})]:
-        # The first one listed keeps an id: GridWork's own, then the most starred.
-        if p["id"] in seen:
-            print(f"- {p['repo']}: left out, {p['id']} is already listed")
-            continue
-        seen.add(p["id"])
-        plugins.append(p)
-        print(f"+ {p['id']} {p['version']}")
     made = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    index = build(listed, made)
     out = Path(sys.argv[1])
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps({"format": 1, "made": made, "categories": categories, "plugins": plugins}, ensure_ascii=False),
-                   encoding="utf-8", newline="\n")
-    print(f"{len(plugins)} plugins, {out.stat().st_size} bytes")
+    out.write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8", newline="\n")
+    print(f"{len(index['plugins'])} plugins, {out.stat().st_size} bytes")
 
 
 if __name__ == "__main__":

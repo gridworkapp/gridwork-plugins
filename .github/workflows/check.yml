@@ -18,3 +18,5 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 tools/check.py
+      # Broken community plugins must never stop the list (tools/make_index.py).
+      - run: python3 -B -m unittest discover -s tools -p "test_*.py"
