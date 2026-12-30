@@ -349,6 +349,23 @@
         "player"
       ],
       "app": 10
+    },
+    {
+      "folder": "countdown",
+      "id": "gridwork.countdown",
+      "name": "Countdown",
+      "description": "Counts the days to birthdays, trips and other dates you are looking forward to.",
+      "category": "daily-life",
+      "icon": "event",
+      "adds": "1 widget in 4 sizes",
+      "keywords": [
+        "birthday",
+        "holiday",
+        "trip",
+        "days left",
+        "date",
+        "event"
+      ]
     }
   ]
 }
