@@ -18,6 +18,9 @@ Your filament spools: what you have, where it is, and how much is left.
 
 - When a print ends, its grams come off the spool. A print that stopped early takes off only its share.
 - If the grams of a print aren't known, it waits in a list until you fill them in.
+- A spool says **Low** when 150 g or less is left. Change that amount, for all spools at once, in **Settings > Plugins > Filament**.
+- The library can show one box at a time: what's in it, and which of its spools is on the printer.
+- With the **Labels** plugin you can print a spool's label from the library.
 - Every spool can have its own ID in plain words, like `PLA-BLACK-01`, to write on it or put on a label.
 - Enter the weight of the empty spool once, and you can weigh a spool to correct what's left.
 
@@ -26,6 +29,13 @@ Your filament spools: what you have, where it is, and how much is left.
 Everything is kept on the tablet. Deleting the plugin also deletes your spools.
 
 ## What's new
+
+### 1.3.0
+
+- Spools that are running low say Low, in the library and on the Printer tab. You choose from how many grams.
+- See what's in each box, and move a spool to another one.
+- Print a spool's label right from the library, if you have the Labels plugin.
+- Fixed: the dashboard could crash when the tablet brought it back with a filament window open.
 
 ### 1.1.1
 
