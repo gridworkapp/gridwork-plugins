@@ -2,7 +2,7 @@
 
 Temperature, humidity and air pressure from small Wi-Fi boards you build yourself.
 
-**Adds:** 1 widget, a Settings page with a building guide, and a line on the Status page.
+**Adds:** 1 widget, a button for Quick routines, a Settings page with a building guide, and a line on the Status page.
 
 ## What you need
 
@@ -23,7 +23,15 @@ that runs it.
 
 Readings go straight from the board to the tablet, inside your home network.
 
+The tablet reads each sensor every 5 minutes and keeps the last 7 days of readings on the tablet, for the charts.
+
 ## What's new
+
+### 1.1.0
+
+- History: charts of the last day or week for each sensor.
+- Alerts, each with its own switch: too warm, too cold, too humid, too dry, or a sensor that stopped answering. All off at first.
+- A Quick routines button, "Open sensors", shows every reading over whichever tab is open.
 
 ### 1.0.1
 
