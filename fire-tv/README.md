@@ -42,6 +42,7 @@ It only talks to the address you enter, inside your home network.
 
 - Sleep timer: tap the moon on the remote and the TV turns off after 30, 60 or 90 minutes. You can stop it any time.
 - New buttons for Quick routines: "TV off in 30 min", "TV off in 60 min", "TV off in 90 min" and "Stop the TV timer".
+- A "TV off in .. min" button counts down while its timer runs. Tap it for one more minute or to stop.
 - The Quick routines buttons now say so when the TV didn't do what you asked, for example when it is still on after
   "TV off".
 - "TV off" now also works while the screensaver is on.
