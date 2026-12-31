@@ -4,7 +4,8 @@ Shows how dry your filament box is, and warns you when it gets damp.
 
 **Adds:** 1 widget, the humidity next to your filament, a warning, a Settings page and a line on the Status page.
 
-**Needs:** the [Sensors](../sensors/README.md) plugin, which is added with it, and a sensor board in your filament box.
+**Needs:** the [Sensors](../sensors/README.md) and [Filament](../filament/README.md) plugins, which are added with it, and
+a sensor board in your filament box.
 
 ## Set it up
 
