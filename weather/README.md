@@ -29,6 +29,7 @@ looked up by the tablet's own Android service. Deleting the plugin also deletes 
 
 - Tap the widget to see the next 24 hours and the next 7 days.
 - The 2x2 widget shows the next four days, each with a small weather picture.
+- Snow days say "40% snow" instead of "40% rain".
 
 ### 1.0.1
 
