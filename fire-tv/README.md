@@ -3,7 +3,7 @@
 Open TV apps, use a remote, turn the TV on or off, and set a sleep timer from the tablet.
 
 **Adds:** 1 widget with your app shortcuts, a remote with a sleep timer, and "TV on", "TV off", "TV home" and
-"TV off in 30 / 60 / 90 min" buttons for Quick routines.
+"TV off in 30 / 60 / 90 min" and "Stop the TV timer" buttons for Quick routines.
 
 ## What you need
 
@@ -41,7 +41,9 @@ It only talks to the address you enter, inside your home network.
 ### 1.2.0
 
 - Sleep timer: tap the moon on the remote and the TV turns off after 30, 60 or 90 minutes. You can stop it any time.
-- New buttons for Quick routines: "TV off in 30 min", "TV off in 60 min" and "TV off in 90 min".
+- New buttons for Quick routines: "TV off in 30 min", "TV off in 60 min", "TV off in 90 min" and "Stop the TV timer".
+- The Quick routines buttons now say so when the TV didn't do what you asked, for example when it is still on after
+  "TV off".
 - "TV off" now also works while the screensaver is on.
 - "TV off" pressed twice quickly can't turn the TV back on anymore.
 - Needs GridWork 1.5.
