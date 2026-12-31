@@ -28,6 +28,12 @@ Adding a light to Smart Life again gives it a new local key. Enter the new one o
 
 ## What's new
 
+### 1.2.0
+
+- New **Quick routines** buttons for each room, like "Office on" and "Office off".
+- A light button only counts as done when the light really switched, so a routine can tell you what failed.
+- Needs GridWork 1.5.
+
 ### 1.1.1
 
 - One bad saved key no longer stops all the lights.
