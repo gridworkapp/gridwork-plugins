@@ -155,7 +155,7 @@
         "money",
         "schedule"
       ],
-      "app": 3,
+      "app": 11,
       "needs": [
         "gridwork.calendar"
       ]
