@@ -1,8 +1,9 @@
 # Fire TV
 
-Open TV apps, use a remote, and turn the TV on or off from the tablet.
+Open TV apps, use a remote, turn the TV on or off, and set a sleep timer from the tablet.
 
-**Adds:** 1 widget with your app shortcuts, a remote, and "TV on", "TV off" and "TV home" buttons for Quick routines.
+**Adds:** 1 widget with your app shortcuts, a remote with a sleep timer, and "TV on", "TV off", "TV home" and
+"TV off in 30 / 60 / 90 min" and "Stop the TV timer" buttons for Quick routines.
 
 ## What you need
 
@@ -28,12 +29,25 @@ Menu names differ a little between Fire TV models.
 - The tablet connects only when you press something and lets go again right after, so other apps can use the TV as well.
 - "TV on" and "TV off" put the Fire TV to sleep or wake it. Whether the screen follows depends on the HDMI-CEC setting of
   your TV.
+- The sleep timer runs on the tablet, so the tablet has to stay on. If the TV doesn't answer when the time is up, the
+  tablet keeps trying for 10 minutes.
 
 ## Privacy
 
 It only talks to the address you enter, inside your home network.
 
 ## What's new
+
+### 1.2.0
+
+- Sleep timer: tap the moon on the remote and the TV turns off after 30, 60 or 90 minutes. You can stop it any time.
+- New buttons for Quick routines: "TV off in 30 min", "TV off in 60 min", "TV off in 90 min" and "Stop the TV timer".
+- A "TV off in .. min" button counts down while its timer runs. Tap it for one more minute or to stop.
+- The Quick routines buttons now say so when the TV didn't do what you asked, for example when it is still on after
+  "TV off".
+- "TV off" now also works while the screensaver is on.
+- "TV off" pressed twice quickly can't turn the TV back on anymore.
+- Needs GridWork 1.5.
 
 ### 1.1.0
 
