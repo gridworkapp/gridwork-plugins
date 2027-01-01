@@ -48,6 +48,14 @@ Not made by or connected to Spotify. Spotify can change its rules for personal a
 
 ## What's new
 
+### 1.2.0
+
+- Sleep timer: tap the moon in the player and pick a time or "end of this song". The music fades out and pauses, and the
+  volume goes back to what it was.
+- New buttons for Quick routines: "Play music", "Pause music", "Music off in 15, 30, 45, 60 or 90 min" and
+  "Cancel music timer". A "Music off" button counts down while its timer runs; tap it for one more minute or to stop.
+- Needs GridWork 1.5.
+
 ### 1.1.1
 
 - Connecting your account now asks for the Settings unlock.
