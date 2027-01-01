@@ -21,7 +21,9 @@ Tip: give the printer a fixed address in your router, so it doesn't change.
 ## What it can do
 
 - Pause, resume and stop a print, change the speed, switch the light, home and move the head, load and unload filament.
-- It **can't start a print**. That stays with you and your slicer.
+- Two **Quick routines** buttons: "Printer light on" and "Printer light off". They only count as done when the printer says so.
+- **Print a file** that is already on the printer, from the ⋯ on its tab. Off until you switch it on in Settings. Every
+  print needs a hold and your fingerprint; no AI, other plugin, phone or routine can start one.
 - The **Filament** plugin adds a spool library to its tab.
 
 ## Privacy
@@ -31,6 +33,12 @@ to the tablet's own photos. Deleting the plugin deletes the address, access code
 The Kiln button opens the website kiln3d.com.
 
 ## What's new
+
+### 1.3.0
+
+- Two new Quick routines buttons: Printer light on and Printer light off.
+- Print a file that is already on the printer, from the ⋯ on its tab. Off until you switch it on, and every print needs your fingerprint.
+- Needs GridWork 1.5.
 
 ### 1.2.1
 
