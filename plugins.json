@@ -264,7 +264,7 @@
       "description": "One tap for bed: lights off, alarms set, night mode on.",
       "category": "daily-life",
       "icon": "bedtime",
-      "adds": "1 widget",
+      "adds": "1 widget and an Open Goodnight button",
       "keywords": [
         "night",
         "sleep",
@@ -273,7 +273,7 @@
         "alarm",
         "lights"
       ],
-      "app": 10
+      "app": 11
     },
     {
       "folder": "calendar",
