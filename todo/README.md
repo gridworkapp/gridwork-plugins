@@ -14,10 +14,17 @@ Add the plugin in **Settings > Plugins**. If its tab isn't in the tab bar, add i
 
 ## Good to know
 
+- Reminders show while GridWork is running. At night they wait until morning.
 - Everything is kept on the tablet. There is no account and nothing is sent to the internet.
 - Deleting the plugin also deletes your lists.
 
 ## What's new
+
+### 1.2.0
+
+- Reminders: a card on the dashboard, with a chime, on the day and at the time you pick. You can set them from your phone too.
+- A reminder you haven't closed comes back after a restart.
+- Needs GridWork 1.5.
 
 ### 1.1.1
 

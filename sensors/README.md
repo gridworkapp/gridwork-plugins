@@ -32,6 +32,7 @@ The tablet reads each sensor every 5 minutes and keeps the last 7 days of readin
 - History: charts of the last day or week for each sensor.
 - Alerts, each with its own switch: too warm, too cold, too humid, too dry, or a sensor that stopped answering. All off at first.
 - A Quick routines button, "Open sensors", shows every reading over whichever tab is open.
+- Needs GridWork 1.5.
 
 ### 1.0.1
 

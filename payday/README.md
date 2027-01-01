@@ -24,6 +24,7 @@ It only knows dates. It never asks for amounts or bank details, and the dates st
 
 - No paydays show until you enter your pay schedule. If you already use Payday, yours stay.
 - A new schedule counts once you tap **Save schedule**.
+- Needs GridWork 1.5.
 
 ### 1.0.1
 

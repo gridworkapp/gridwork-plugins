@@ -31,6 +31,7 @@ looked up by the tablet's own Android service. Deleting the plugin also deletes 
 - The 2x2 widget shows the next four days, each with a small weather picture.
 - Snow days say "40% snow" instead of "40% rain".
 - Quick routines has a new button, "Open forecast". It works without the Weather widget.
+- Needs GridWork 1.5.
 
 ### 1.0.1
 

@@ -36,6 +36,7 @@ Deleting the plugin deletes its settings, never your events.
 
 - Event reminders: a card on the dashboard, with a chime, when an event's own reminder is due. Off until you switch it on.
 - Tap Open on the card to go to that day in the calendar.
+- Needs GridWork 1.5.
 
 ### 1.1.1
 

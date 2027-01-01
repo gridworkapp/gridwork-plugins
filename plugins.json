@@ -30,7 +30,7 @@
       "description": "Open TV apps, use a remote and turn the TV on or off.",
       "category": "music-tv",
       "icon": "tv",
-      "adds": "1 widget, a remote and 3 quick buttons",
+      "adds": "1 widget, a remote and quick buttons",
       "needsGear": "A Fire TV with ADB debugging switched on",
       "keywords": [
         "television",
@@ -41,7 +41,7 @@
         "apps",
         "volume"
       ],
-      "app": 10
+      "app": 11
     },
     {
       "folder": "connections",
@@ -79,7 +79,7 @@
         "stock",
         "storage"
       ],
-      "app": 10
+      "app": 11
     },
     {
       "folder": "sensors",
@@ -88,7 +88,7 @@
       "description": "Temperature and humidity from Wi-Fi boards you build.",
       "category": "smart-home",
       "icon": "thermometer",
-      "adds": "1 widget and a building guide",
+      "adds": "1 widget, a quick button and a building guide",
       "needsGear": "A sensor board you build (its program isn't published yet)",
       "keywords": [
         "temperature",
@@ -98,7 +98,7 @@
         "room",
         "climate"
       ],
-      "app": 2
+      "app": 11
     },
     {
       "folder": "filament-humidity",
@@ -107,7 +107,7 @@
       "description": "See how dry your filament box is, with a warning when it gets damp.",
       "category": "workshop",
       "icon": "humidity",
-      "adds": "Humidity next to your filament and a damp warning",
+      "adds": "1 widget, humidity next to your filament and a damp warning",
       "needsGear": "A sensor board in your filament box",
       "needs": [
         "gridwork.sensors",
@@ -120,7 +120,7 @@
         "3d printing",
         "moisture"
       ],
-      "app": 2
+      "app": 11
     },
     {
       "folder": "todo",
@@ -138,7 +138,7 @@
         "chores",
         "planner"
       ],
-      "app": 8
+      "app": 11
     },
     {
       "folder": "payday",
@@ -205,7 +205,7 @@
       "description": "The weather now and the next days.",
       "category": "daily-life",
       "icon": "brief",
-      "adds": "1 widget and the weather in the morning brief",
+      "adds": "1 widget, a quick button and the weather in the morning brief",
       "keywords": [
         "forecast",
         "rain",
@@ -213,7 +213,7 @@
         "snow",
         "sun"
       ],
-      "app": 5
+      "app": 11
     },
     {
       "folder": "lights",
@@ -233,7 +233,7 @@
         "rooms",
         "dimmer"
       ],
-      "app": 8
+      "app": 11
     },
     {
       "folder": "shifts",
@@ -291,7 +291,7 @@
         "google",
         "schedule"
       ],
-      "app": 10
+      "app": 11
     },
     {
       "folder": "filament",
@@ -308,7 +308,7 @@
         "petg",
         "material"
       ],
-      "app": 9,
+      "app": 11,
       "needs": [
         "gridwork.printer",
         "gridwork.parts"
@@ -339,7 +339,7 @@
       "description": "See what's playing, pick a song and choose the speaker.",
       "category": "music-tv",
       "icon": "music_note",
-      "adds": "A widget, and the song on the night screen",
+      "adds": "A widget, quick buttons, and the song on the night screen",
       "needsGear": "Spotify Premium and your own free Spotify developer app",
       "keywords": [
         "music",
@@ -348,7 +348,7 @@
         "speaker",
         "player"
       ],
-      "app": 10
+      "app": 11
     },
     {
       "folder": "countdown",

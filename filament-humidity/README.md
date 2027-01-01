@@ -24,6 +24,7 @@ The history comes from the Sensors plugin and goes back 7 days. It fills up whil
 - See the humidity of the last day or week as a chart, on the plugin's Settings page.
 - New Home widget, "Filament box": how dry your box is now, with the last day as a chart on the bigger sizes.
 - New button for Quick routines, "Open filament humidity": the number and the chart over any tab, also without the widget.
+- Needs GridWork 1.5.
 
 ### 1.0.0
 

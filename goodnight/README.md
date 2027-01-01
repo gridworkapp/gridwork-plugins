@@ -28,6 +28,7 @@ It connects to nothing itself. It only asks the plugins above to do their part.
 
 - New Quick routines button: "Open Goodnight" opens the check of tomorrow from any tab. You still press Goodnight yourself.
 - On snow days the check of tomorrow says snow instead of rain.
+- Needs GridWork 1.5.
 
 ### 1.2.0
 

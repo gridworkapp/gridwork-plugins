@@ -42,6 +42,15 @@ It's off at first. You can scan labels there too, by taking a photo of them.
 
 ## What's new
 
+### 1.4.0
+
+- A Places screen beside Parts: pick a spot to see its bins and what's in it. Add up to 50 bins at once.
+- Search places by name or by what's in them.
+- Print a part's label with one tap, if you have the Labels plugin.
+- Deleting a place first says how many items lose their place.
+- Your filament says Low from the amount you chose in Filament.
+- Needs GridWork 1.5.
+
 ### 1.2.1
 
 - An AI you connect can't search your notes anymore.

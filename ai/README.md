@@ -35,6 +35,7 @@ Lets an AI on your computer, such as Claude Code, see and use the parts of your 
 - New Home widget, "AI suggestions": what your AIs suggested and is waiting for you. Tap it to open them.
 - With the widget on Home or a widget tab, the gold suggestions strip stays away.
 - New connections are called "gridwork" in Claude Code. The ones you already have keep working.
+- Needs GridWork 1.5.
 
 ### 1.1.1
 

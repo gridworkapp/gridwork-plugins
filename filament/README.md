@@ -36,6 +36,7 @@ Everything is kept on the tablet. Deleting the plugin also deletes your spools.
 - See what's in each box, and move a spool to another one.
 - Print a spool's label right from the library, if you have the Labels plugin.
 - Fixed: the dashboard could crash when the tablet brought it back with a filament window open.
+- Needs GridWork 1.5.
 
 ### 1.1.1
 
