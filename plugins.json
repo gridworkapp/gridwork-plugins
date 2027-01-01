@@ -167,7 +167,7 @@
       "description": "Let an AI on your computer use what you switch on.",
       "category": "computers",
       "icon": "hub",
-      "adds": "A Settings page. Starts switched off.",
+      "adds": "1 widget and a Settings page. Starts switched off.",
       "needsGear": "An AI on your computer that supports MCP",
       "keywords": [
         "claude",
@@ -176,7 +176,7 @@
         "chatgpt",
         "automation"
       ],
-      "app": 10
+      "app": 11
     },
     {
       "folder": "remote",
