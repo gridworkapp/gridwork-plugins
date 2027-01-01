@@ -401,6 +401,24 @@
         "kitchen",
         "snooze"
       ]
+    },
+    {
+      "folder": "meal-prep",
+      "id": "gridwork.mealprep",
+      "name": "Meal prep",
+      "description": "Plan the week's meals and get a shopping list from them. Set how many people you cook for in Settings > Plugins > Meal prep. It starts at 4.",
+      "category": "daily-life",
+      "icon": "event",
+      "adds": "1 tab, 1 widget in 4 sizes and a phone page",
+      "keywords": [
+        "meals",
+        "dinner",
+        "recipes",
+        "shopping list",
+        "groceries",
+        "week",
+        "kids"
+      ]
     }
   ]
 }
