@@ -383,6 +383,24 @@
         "zpl",
         "sticker"
       ]
+    },
+    {
+      "folder": "clock",
+      "id": "gridwork.clock",
+      "name": "Clock",
+      "description": "Timers, a stopwatch and alarms that ring right on your dashboard.",
+      "category": "daily-life",
+      "icon": "alarm",
+      "adds": "a tab, 3 widgets and Quick routines buttons",
+      "keywords": [
+        "timer",
+        "alarm",
+        "stopwatch",
+        "countdown",
+        "wake up",
+        "kitchen",
+        "snooze"
+      ]
     }
   ]
 }
