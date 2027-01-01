@@ -24,15 +24,24 @@ Tip: give the printer a fixed address in your router, so it doesn't change.
 - Two **Quick routines** buttons: "Printer light on" and "Printer light off". They only count as done when the printer says so.
 - **Print a file** that is already on the printer, from the ⋯ on its tab. Off until you switch it on in Settings. Every
   print needs a hold and your fingerprint; no AI, other plugin, phone or routine can start one.
+- **Hotends:** keep a list of yours with size and steel, and tap the one that is on. "Print a file" then warns you when a
+  file is made for another size, or when the filament needs hardened steel. It also keeps an estimate of the hours each one
+  has printed: only printing that GridWork sees counts, and you can correct the number.
 - The **Filament** plugin adds a spool library to its tab.
 
 ## Privacy
 
 The tablet talks straight to the printer on your own network. The access code stays on the tablet. Pictures you save go
-to the tablet's own photos. Deleting the plugin deletes the address, access code and serial number.
+to the tablet's own photos. Deleting the plugin deletes the address, access code, serial number and your hotend list.
 The Kiln button opens the website kiln3d.com.
 
 ## What's new
+
+### 1.4.0
+
+- New Hotends button on the Printer tab: your own list, which one is on, and about how many hours each has printed.
+- Print a file warns you when a file is for another hotend size, or when the filament needs hardened steel.
+- Print a file now opens files made by Bambu Studio. Before, it said "This file isn't sliced".
 
 ### 1.3.0
 
