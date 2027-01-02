@@ -21,14 +21,22 @@ Your filament spools: what you have, where it is, and how much is left.
 - A spool says **Low** when 150 g or less is left. Change that amount, for all spools at once, in **Settings > Plugins > Filament**.
 - The library can show one box at a time: what's in it, and which of its spools is on the printer.
 - With the **Labels** plugin you can print a spool's label from the library.
-- Every spool can have its own ID in plain words, like `PLA-BLACK-01`, to write on it or put on a label.
-- Enter the weight of the empty spool once, and you can weigh a spool to correct what's left.
+- Every spool gets an ID in plain words, like `PLA-BLACK-01`, to write on it or put on a label. Change it in **Edit**.
+- Enter the weight of the empty spool once (tap the spool, then **Edit**), and you can weigh a spool to correct what's left.
 
 ## Privacy
 
 Everything is kept on the tablet. Deleting the plugin also deletes your spools.
 
 ## What's new
+
+### 1.4.0
+
+- Adding a spool is quick: type, color, brand if you like, and 1 kg unless you change it. Its ID writes itself.
+- The rest (the color's own name, the empty spool's weight, its place, your own ID) is in Edit when you tap the spool.
+- The phone icon in the corner asks the same few things on your phone.
+- The library is easier to read: one clear name, like Polymaker PLA, with the details small underneath.
+- One sort button: tap it to turn the order around, hold it to sort by something else. One list to pick a box from.
 
 ### 1.3.0
 
