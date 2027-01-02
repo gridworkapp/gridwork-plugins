@@ -460,6 +460,25 @@
         "service",
         "playlist"
       ]
+    },
+    {
+      "folder": "ptz-camera",
+      "id": "gridwork.ptz-camera",
+      "name": "PTZ Camera (WIP)",
+      "description": "Work in progress: not finished, and still being tested on a real camera. Don't rely on it for a live service. Moves a PTZOptics camera to saved shots, softly.",
+      "category": "music-tv",
+      "icon": "camera",
+      "adds": "a tab, a widget and Quick routines buttons",
+      "keywords": [
+        "ptz",
+        "ptzoptics",
+        "visca",
+        "church",
+        "stream",
+        "obs",
+        "joystick",
+        "shots"
+      ]
     }
   ]
 }
