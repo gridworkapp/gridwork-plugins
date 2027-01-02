@@ -441,6 +441,25 @@
         "twitch",
         "mute"
       ]
+    },
+    {
+      "folder": "propresenter",
+      "id": "gridwork.propresenter",
+      "name": "ProPresenter",
+      "description": "Runs your ProPresenter slides from the tablet: pictures, next and previous, notes, clear and stage screens.",
+      "category": "computers",
+      "icon": "tv",
+      "adds": "1 widget in 2 sizes, a tab and Quick routines buttons",
+      "keywords": [
+        "church",
+        "slides",
+        "presentation",
+        "worship",
+        "lyrics",
+        "stage",
+        "service",
+        "playlist"
+      ]
     }
   ]
 }
