@@ -419,6 +419,28 @@
         "week",
         "kids"
       ]
+    },
+    {
+      "folder": "obs",
+      "id": "gridwork.obs",
+      "name": "OBS",
+      "description": "Run OBS on your computer: scenes, picture, sound, stream and recording.",
+      "category": "computers",
+      "icon": "tv",
+      "adds": "a tab, 4 widgets and Quick routines buttons",
+      "needsGear": "A computer with OBS on the same network",
+      "keywords": [
+        "obs",
+        "stream",
+        "streaming",
+        "recording",
+        "scenes",
+        "live",
+        "church",
+        "youtube",
+        "twitch",
+        "mute"
+      ]
     }
   ]
 }
