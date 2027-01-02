@@ -41,6 +41,9 @@ The Kiln button opens the website kiln3d.com.
 
 - New Hotends button on the Printer tab: your own list, which one is on, and about how many hours each has printed.
 - Print a file warns you when a file is for another hotend size, or when the filament needs hardened steel.
+
+### 1.3.1
+
 - Print a file now opens files made by Bambu Studio. Before, it said "This file isn't sliced".
 
 ### 1.3.0
