@@ -498,6 +498,24 @@
         "sleep",
         "apps"
       ]
+    },
+    {
+      "folder": "slides",
+      "id": "gridwork.slides",
+      "name": "Slides",
+      "description": "The remote for a slide show on your Windows PC: next, back, jump, notes and a timer.",
+      "category": "computers",
+      "icon": "computer",
+      "adds": "a tab, a widget and Quick routines buttons",
+      "keywords": [
+        "slides",
+        "powerpoint",
+        "presentation",
+        "remote",
+        "clicker",
+        "notes",
+        "timer"
+      ]
     }
   ]
 }
