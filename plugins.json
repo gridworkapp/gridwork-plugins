@@ -516,6 +516,28 @@
         "notes",
         "timer"
       ]
+    },
+    {
+      "folder": "serial-bridge",
+      "id": "gridwork.serial-bridge",
+      "name": "Screen Control",
+      "description": "Turns projectors and TVs on and off and picks their input, through a small ESP32 box on each screen's serial port.",
+      "category": "music-tv",
+      "icon": "tv",
+      "adds": "a tab, a widget and Quick routines buttons",
+      "needsGear": "An ESP32 box on each screen's serial port",
+      "keywords": [
+        "projector",
+        "tv",
+        "church",
+        "rs-232",
+        "serial",
+        "esp32",
+        "lg",
+        "optoma",
+        "epson",
+        "benq"
+      ]
     }
   ]
 }
