@@ -4,6 +4,10 @@ Switch, dim and color your lights from the tablet, one by one or a whole room.
 
 **Adds:** widgets for lights and rooms, and buttons for Quick routines.
 
+- **All your lights in one popup:** tap the heading of a Lights widget. Tap a room or a light there for its colors and timer.
+- **Scenes:** save how your lights are now, and bring that back with one tap.
+- **Turn off after** 15 minutes to 2 hours, for a light or a whole room. This works only while the tablet is running.
+
 ## What you need
 
 - **Tuya or Smart Life** lights that use protocol version **3.3**, on the same home network as the tablet. Other versions
@@ -24,9 +28,18 @@ Adding a light to Smart Life again gives it a new local key. Enter the new one o
 
 - The tablet talks straight to your lights, inside your home network. Nothing goes to the Tuya cloud.
 - The local keys are saved on the tablet. A saved key is never shown again.
-- Deleting the plugin also deletes your lights, their keys, names and rooms.
+- Deleting the plugin also deletes your lights, their keys, names, rooms, scenes and timers.
 
 ## What's new
+
+### 1.3.0
+
+- Tap the heading of a Lights widget to see all your rooms and lights in one popup.
+- **Scenes:** save how your lights are now under a name and bring it back with one tap, also from Quick routines. If a
+  light doesn't answer, you're told which one.
+- **Turn off after** 15 minutes to 2 hours, for a light or a room.
+- The color circle on a widget now opens brightness, colors and the timer together.
+- Needs GridWork 1.5.
 
 ### 1.2.0
 
