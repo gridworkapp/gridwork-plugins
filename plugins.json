@@ -479,6 +479,25 @@
         "joystick",
         "shots"
       ]
+    },
+    {
+      "folder": "pc",
+      "id": "gridwork.pc",
+      "name": "PC",
+      "description": "Shows how busy your Windows PC is, and lets you lock it, put it to sleep and open apps.",
+      "category": "computers",
+      "icon": "computer",
+      "adds": "2 widgets and a tab",
+      "keywords": [
+        "windows",
+        "computer",
+        "processor",
+        "memory",
+        "temperature",
+        "lock",
+        "sleep",
+        "apps"
+      ]
     }
   ]
 }
